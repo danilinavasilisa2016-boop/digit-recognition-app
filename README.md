@@ -10,16 +10,16 @@
 * **Работа с изображениями:** Pillow (PIL)
 * **Машинное обучение:** Scikit-learn / NumPy (модель хранится в `.pkl`)
 
-## 🚀 Установка и запуск
+## Установка и запуск
 1. **Клонируйте репозиторий:**
    ```bash
    git clone https://github.com/danilinavasilisa2016-boop/digit-recognition-app.git
    cd digit-recognition-app
 ## Установите необходимые библиотеки:
-  ```bash
+ ```bash
 pip install -r requirements.txt
-
 (Если файла requirements.txt нет, установите библиотеки вручную:
-  ```bash  pip install pillow numpy scikit-learn)
+ pip install pillow numpy scikit-learn)
+
 ## Запустите приложение:
 python main1.py
