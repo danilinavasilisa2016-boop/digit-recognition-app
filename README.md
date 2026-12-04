@@ -16,8 +16,8 @@
    git clone https://github.com/danilinavasilisa2016-boop/digit-recognition-app.git
    cd digit-recognition-app
 ## Установите необходимые библиотеки:
- ```bash
 pip install -r requirements.txt
+
 (Если файла requirements.txt нет, установите библиотеки вручную:
  pip install pillow numpy scikit-learn)
 
